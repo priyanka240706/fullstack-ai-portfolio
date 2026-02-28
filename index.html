@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="" />
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+  <meta name="generator" content="Hugo 0.84.0" />
+  <title>Portfolio | Aliya Priyanka Govender</title>
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/cover/" />
+
+  <!-- Bootstrap core CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+
+  <!-- Bootstrap icons  -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  <!-- Custom styles for this template -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body class="bg-light">
+
+  <header class="px-5 p-3 text-white fixed-top scrolling">
+    <div>
+      <h3 class="float-md-start text-center">Portfolio</h3>
+      <nav class="nav nav-masthead justify-content-center float-md-end">
+        <a class="nav-link active" aria-current="page" href="#">Home</a>
+        <a class="nav-link" href="#about-us">About us</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button class="dark-mode">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+  <div class="banner-wrap vh-100 vw-100 d-flex align-items-center justify-content-center text-white">
+    <div class="overlay"></div>
+    <main class="text-center">
+      <h1 class="display-1">I am Aliya Priyanka Govender</h1>
+      <span class="lead" id="typed"></span>
+    </main>
+  </div>
+
+  <section id="about-us">
+    <div class="container p-5">
+      <div class="card">
+        <div class="card-body">
+          <div class="row p-3">
+            <div class="col-md-6 col-sm-12">
+              <div class="row">
+                <div class="col-md-5">
+                  <img
+                    src="data:image/webp;base64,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"
+                    class="img-fluid" alt="Image of profile for the about me section">
+                </div>
+                <div class="col-md-7 mt-3">
+                  <p><strong>Name: </strong>Aliya Priyanka Govender</p>
+                  <p><strong>Profile: </strong>Full Stack Artificial Intelligence Engineer</p>
+                  <p><strong>Email: </strong>govenderpriyanka01@gmail.com</p>
+                  <p><strong>Phone: </strong>+60 273 7206</p>
+                  <p>
+                    <strong>Skills: </strong>
+                    <span class="badge rounded-pill bg-dark">HTML</span>
+                    <span class="badge rounded-pill bg-dark">CSS</span>
+                    <span class="badge rounded-pill bg-dark">git</span>
+                    <span class="badge rounded-pill bg-dark">javascript</span>
+                    <span class="badge rounded-pill bg-dark">firebase</span>
+                    <span class="badge rounded-pill bg-dark">OOP</span>
+                    <span class="badge rounded-pill bg-dark">ReactJS</span>
+                    <span class="badge rounded-pill bg-dark">Redux</span>
+                    <span class="badge rounded-pill bg-dark">NodeJS</span>
+                    <span class="badge rounded-pill bg-dark">MongoDB</span>
+                    <span class="badge rounded-pill bg-dark">Express</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mt-3">
+              <h1 class="text-center text-md-start"><mark>About me</mark></h1>
+              <p class="lead">Aspiring Fullstack Artificial Intelligence Developer with a proven track record of
+                delivering tailored web solutions for startups and small businesses. Currently advancing my expertise
+                through Zaio's Fullstack AI Development program (expected graduation 2026), with a strong foundation in
+                frontend technologies (HTML, CSS, JavaScript, ReactJS) and backend systems (NodeJS, Express, MongoDB,
+                REST APIs).
+                My goal is to bridge the gap between AI innovation and fullstack development, building scalable
+                applications that empower businesses and enhance user experiences.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <div class="container p-5">
+      <div class="row">
+        <h1 class="text-center"><mark>Projects</mark></h1>
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/tesla.png" class="card-img-top" alt="Image of Tesla Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Tesla Landing Page</h5>
+              <p class="card-text">Built this with HTML & CSS</p>
+              <a href="https://twitter-project08.netlify.app" target="_blank" class="btn btn-primary">View
+                Website</a>
+              <a href="https://github.com/priyanka240706/tesla-landing-page.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/netflix.png" class="card-img-top" alt="Image of Netflix Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Netflix Landing Page</h5>
+              <p class="card-text">Built this with HTML & CSS</p>
+              <a href="https://net-flix-lp-clone.netlify.app" target="_blank" class="btn btn-primary">View Website</a>
+              <a href="https://github.com/priyanka240706/netflix-clone.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/youtube.png" class="card-img-top" alt="Image of Youtube Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Youtube</h5>
+              <p class="card-text">Built this with HTML & CSS</p>
+              <a href="https://you-tube-clone07.netlify.app" target="_blank" class="btn btn-primary">View Website</a>
+              <a href="https://github.com/priyanka240706/youtube-clone.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/spotify.png" class="card-img-top" alt="Image of Spotify Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Spotify</h5>
+              <p class="card-text">Built this with HTML & CSS</p>
+              <a href="https://spotify-app-clone07.netlify.app" target="_blank" class="btn btn-primary">View Website</a>
+              <a href="https://github.com/priyanka240706/spotify-clone.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/business-landing-page.png" class="card-img-top"
+              alt="Image of Tech company Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Tech company landing page</h5>
+              <p class="card-text">Built this with HTML & CSS</p>
+              <a href="https://corporate-landing-page-clone.netlify.app" target="_blank" class="btn btn-primary">View
+                Website</a>
+              <a href="https://github.com/priyanka240706/business-landing-page.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 mt-3">
+          <div class="card">
+            <img src="./project-screenshots/google-keep-app-js.png" class="card-img-top"
+              alt="Image of Google Keep App Logo" />
+            <div class="card-body">
+              <h5 class="card-title">Google Keep App</h5>
+              <p class="card-text">Built this with HTML, CSS & JS</p>
+              <a href="https://google-keep-app-js.netlify.app" target="_blank" class="btn btn-primary">View Website</a>
+              <a href="https://github.com/priyanka240706/google-keep-app-js.git" target="_blank"
+                class="btn btn-outline-dark"><i class="bi bi-code-slash"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container p-5">
+      <div class="card p-3">
+        <div class="card-body px-5 text-center">
+          <h1><mark>Let's Connect</mark></h1>
+          <p class="lead">
+            Would love to connect with fellow developers, employers looking
+            for developers, or anyone looking to get web development done.
+          </p>
+          <a class="fs-2" href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram m-2"></i></a>
+          <a class="fs-2" href="https://www.linkedin.com" target="_blank"><i class="bi bi-linkedin m-2"></i></a>
+          <a class="fs-2" href="https://github.com" target="_blank"><i class="bi bi-github m-2"></i></a>
+
+          <form>
+            <div class="mb-3">
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                placeholder="Enter Email Address" required />
+            </div>
+
+            <div class="mb-3">
+              <input type="text" class="form-control" id="name" placeholder="Enter Name" required />
+            </div>
+
+            <div class="mb-3">
+              <input type="text" class="form-control" id="subject" placeholder="Enter Subject" required />
+            </div>
+
+            <div class="mb-3">
+              <textarea class="form-control" aria-label="with textarea" placeholder="Enter Message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-center text-white">
+    <div class="container p-3">
+      <p>Developed by Aliya Priyanka Govender using Bootstrap, for Zaio Bootstrap course</p>
+    </div>
+  </footer>
+
+  <script>
+
+    window.addEventListener("scroll", () => {
+      const header = document.querySelector("header")
+      header.classList.toggle("scrolling", window.scrollY > 0)
+    })
+
+  </script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+  <script>
+    var typed = new Typed('#typed', {
+      strings: ['Fullstack Developer', 'Coding instructor.', 'Enterpreneur'],
+      loop: true,
+      typeSpeed: 75,
+      shuffle: true
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
